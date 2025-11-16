@@ -4,7 +4,7 @@
 # Traccar Auto Upgrade Script for Ubuntu
 # ============================================
 
-VERSION="5.12"   # <<< Change this if newer version is available
+VERSION="6.10.0"   # <<< Change this if newer version is available
 FILE="traccar-linux-64-${VERSION}.zip"
 URL="https://github.com/traccar/traccar/releases/download/v${VERSION}/${FILE}"
 
